@@ -1,0 +1,22 @@
+# Python environment with the versions used for the thesis.
+#
+#   conda env create -f environment.yml
+#
+# Then install zigvid and EuclideanPH1 from external/ .
+name: tda
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - numpy==2.0.0
+      - scipy==1.15.3
+      - matplotlib==3.10.9
+      - pillow==12.2.0
+      - ripser==0.6.15
+      - persim==0.3.8
+      - gudhi==3.11.0
+      - dionysus @ git+https://github.com/mrzv/dionysus.git@f7c1a37a25d4384d22bb1c904a1d5c934ea02c47
+      - ipykernel
+      - ipywidgets==8.1.9

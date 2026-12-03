@@ -1,0 +1,16 @@
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+docs/build/
+docs/site/
+tmp.gif
+gks.*
+Manifest.toml
+.vscode/
+experiments/.CondaPkg
+experiments/.ipynb_checkpoints
+experiments/coarsening_paper/copytopaper.sh
+.experiments
+experiments/coarsening_paper/bifurcations/bifurcation_data.jld2
+experiments/coarsening_paper/coalesence/particles_coalescence.jld2
+**/SG.jld2

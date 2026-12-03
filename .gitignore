@@ -1,0 +1,25 @@
+# large or generated files
+data/coarsening/kde.npy
+data/coarsening/mfl.npy
+data/coarsening/mfl_smooth.npy
+particle-systems/runs/
+tda/results/
+tda/media/
+tda/flashcubical/results/
+tda/flashcubical/media/
+tda/external/EuclideanPH1/Final_algorithm_2D
+
+# build artefacts and environments
+target/
+build/
+*.o
+*.so
+*.dylib
+__pycache__/
+*.pyc
+.venv/
+
+# editor / operating system
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
