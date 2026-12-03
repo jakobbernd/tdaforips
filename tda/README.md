@@ -48,19 +48,6 @@ The snapshot samples of the thesis were drawn without a seed, so the files in
 `../data/` are needed to reproduce Computation 1 [A].
 
 
-
-## Running
-
-- Figures are written to `media/` (or to the folder in the environment
-  variable `TDA_MEDIA_DIR`).
-- The green lines of the bottleneck matchings are not unique and depend on the
-  hash seed; set `PYTHONHASHSEED=0` to reproduce the figures exactly.
-- Without a user interface (nbconvert) set `TDA_NO_WIDGETS=1`.
-- `2B_formation` labels its figures with LaTeX and needs a LaTeX installation.
-- All notebooks run in under a minute, except `1A_formation`: EuclideanPH1
-  takes about 2.5 minutes per point cloud (about three hours for all 120). Its
-  raw output is cached in `results/1A/formation/<side>/raw/`.
-
 ## Environment
 
 ```
